@@ -1,0 +1,92 @@
+#disaster-bar {
+	background-color: #231e46;
+}
+
+@media (min-width:768px) and (max-width:1023px) {
+	#disaster-bar {
+		background-color: #231e4680;
+		margin-top: -12.5%;
+	}
+
+}
+
+#disaster-clock, #disaster-button {
+	background-color: #04040c;
+	font-weight: bold;
+	font-size: 18px;
+	color: #231e46;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+#disaster-button {
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+}
+
+#disaster-clock {
+	padding-right: 1.5%;
+}
+
+#search-container {
+	width: 100%;
+}
+
+#search-container input {
+	flex: 1;
+}
+
+#search-button {
+	font-weight: bold;
+	background-color: #04040c;
+	color: #231e46;
+}
+
+#config-buttons {
+	margin-bottom: 40.7%;
+}
+
+@media (min-width:1200px) {
+	#config-buttons {
+		margin-bottom: 20.7%;
+	}
+
+}
+
+.my-item-class {
+	text-transform: uppercase;
+	height: 100%;
+	margin: 0;
+	width: 100%;
+	border-radius: 10px;
+	padding: 5%;
+	background-color: #231e4690;
+}
+
+.item-container {
+	position: relative;
+}
+
+.tooltip-apps {
+	position: absolute;
+	bottom: -10px;
+	left: 50%;
+	transform: translateX(-50%);
+	z-index: 9999;
+	background: #07060670;
+	color: #fff;
+	padding: 10px;
+	border-radius: 6px;
+	width: 115%;
+}
+
+.title {
+	display: block;      /* o inline-block */
+	width: 100%;      /* asegura el ancho del contenedor */
+	white-space: nowrap;      /* evita que baje de línea */
+	overflow: hidden;      /* oculta el texto que sobra */
+	text-overflow: ellipsis;      /* añade los "..." */
+}
